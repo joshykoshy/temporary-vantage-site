@@ -5,6 +5,7 @@ import { Reveal } from "@/components/motion";
 import { Intro } from "@/components/intro";
 import { Nav } from "@/components/nav";
 import { Showcase3D } from "@/components/showcase-3d";
+import { Splash } from "@/components/splash";
 
 import haloPoster from "@/public/media/halo-poster.jpg";
 import clipObstacles from "@/public/media/clip-obstacles.jpg";
@@ -98,6 +99,7 @@ export default function Home() {
       <Nav />
 
       <main id="main" tabIndex={-1} className="outline-none">
+        <Splash />
         <Intro />
 
         {/* Meet the Halo */}

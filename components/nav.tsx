@@ -14,11 +14,11 @@ export function Nav() {
   const [open, setOpen] = useState(false);
   const [overIntro, setOverIntro] = useState(true);
 
-  // Stay out of the way while the full-screen intro is on screen; focus brings it back.
+  // Stay out of the way while the splash or the full-screen intro is on screen; focus brings it back.
   useEffect(() => {
     const intro = document.getElementById("intro");
     if (!intro) return;
-    const io = new IntersectionObserver(([e]) => setOverIntro(e.intersectionRatio > 0.35), { threshold: [0, 0.35, 1] });
+    const io = new IntersectionObserver(([e]) => setOverIntro(e.intersectionRatio > 0.35 || e.boundingClientRect.top > 0), { threshold: [0, 0.35, 1] });
     io.observe(intro);
     return () => io.disconnect();
   }, []);

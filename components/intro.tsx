@@ -185,7 +185,10 @@ export function Intro() {
       {/* Central title */}
       <div className="absolute inset-0 grid place-items-center px-5">
         <m.div style={{ x: tX, y: tY }} className={`text-center lg:max-w-[calc(100vw-13rem)] ${still}`}>
-          <p className={`mb-4 text-sm font-medium tracking-[0.2em] text-amber uppercase ${shadow}`}>Vantage Vision Halo</p>
+          <p className={`mb-4 text-sm font-medium tracking-[0.2em] text-amber uppercase ${shadow}`}>
+            {/* Landing spot for the <Splash> title: each word is a flight target. */}
+            <span data-brand-word className="inline-block">Vantage</span> <span data-brand-word className="inline-block">Vision</span> <span data-brand-word className="inline-block">Halo</span>
+          </p>
           <m.p
             key={active}
             aria-hidden="true"
